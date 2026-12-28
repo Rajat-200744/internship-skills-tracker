@@ -1,0 +1,240 @@
+[
+ {
+  "id": "greenhouse:mill:4760480005",
+  "title": "Data Infrastructure Intern, Spring 2027",
+  "skills": [
+   "AWS",
+   "Airflow",
+   "Data modeling",
+   "Data quality",
+   "Databricks",
+   "ETL/pipelines",
+   "Google Cloud",
+   "SQL",
+   "Snowflake",
+   "dbt"
+  ]
+ },
+ {
+  "id": "ashby:nexus-cognitive:22c64819-67fc-48d0-b206-5b41d370f6a5",
+  "title": "Data Engineering Intern",
+  "skills": [
+   "AWS",
+   "Airflow",
+   "Azure",
+   "Data quality",
+   "ETL/pipelines",
+   "Generative AI/LLMs",
+   "Google Cloud",
+   "Java",
+   "Python",
+   "SQL",
+   "Scala",
+   "Snowflake",
+   "Spark",
+   "dbt"
+  ]
+ },
+ {
+  "id": "ashby:barnes:1881dbc0-846e-4805-968f-4e27d663f7b0",
+  "title": "2027 BT RISE Internship - Information Technology Data Intern",
+  "skills": [
+   "Data quality",
+   "Excel",
+   "Statistics"
+  ]
+ },
+ {
+  "id": "greenhouse:integrainterns:5406101008",
+  "title": "(SPRING) Data Analyst Intern",
+  "skills": [
+   "Excel",
+   "Python",
+   "R",
+   "SQL",
+   "Statistics"
+  ]
+ },
+ {
+  "id": "lever:stradaeducation:d8109e92-5156-48e2-879f-c9ea299e971b",
+  "title": "Strada Education Foundation Internship: Clear Outcomes and Data Science Intern",
+  "skills": [
+   "Looker",
+   "Python",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8",
+  "title": "Data Engineer Intern",
+  "skills": [
+   "Data modeling",
+   "ETL/pipelines",
+   "Generative AI/LLMs",
+   "Git",
+   "Google Cloud",
+   "Python",
+   "SQL",
+   "Snowflake"
+  ]
+ },
+ {
+  "id": "greenhouse:legendcareers:4762567005",
+  "title": "Data Science, Omics Intern",
+  "skills": [
+   "Data quality",
+   "Python",
+   "R",
+   "Statistics"
+  ]
+ },
+ {
+  "id": "greenhouse:perpay:4076934007",
+  "title": "Analytics Internship, Summer 2027",
+  "skills": [
+   "Python",
+   "SQL",
+   "Statistics",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "greenhouse:sharkninjaoperatingllc:4730382006",
+  "title": "Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)",
+  "skills": [
+   "AWS",
+   "Generative AI/LLMs",
+   "Looker",
+   "Power BI",
+   "Python",
+   "SQL",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "greenhouse:divergent:5393519008",
+  "title": "Summer 2027 Business Intelligence Intern",
+  "skills": [
+   "Data modeling",
+   "Excel",
+   "Looker",
+   "Power BI",
+   "Python",
+   "SQL",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "lever:fireworkhq:36722fbd-2705-4beb-83aa-1884068eaa09",
+  "title": "Data Engineer Intern",
+  "skills": [
+   "Airflow",
+   "Data quality",
+   "ETL/pipelines",
+   "Generative AI/LLMs",
+   "Google Cloud",
+   "Python",
+   "SQL",
+   "Snowflake",
+   "Spark"
+  ]
+ },
+ {
+  "id": "greenhouse:point72:8885299002",
+  "title": "2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research",
+  "skills": [
+   "Data quality",
+   "Machine learning",
+   "Python",
+   "R",
+   "SQL",
+   "Spark",
+   "Statistics"
+  ]
+ },
+ {
+  "id": "greenhouse:fanaticscollectibles:4507789009",
+  "title": "Summer 2027 Internship - Manufacturing Planning & Analytics Intern",
+  "skills": [
+   "Excel",
+   "Generative AI/LLMs",
+   "Power BI"
+  ]
+ },
+ {
+  "id": "greenhouse:farmcreditbankoftexas:4551802009",
+  "title": "Data Engineer Intern - Cloud Data Platform, ML & AI",
+  "skills": [
+   "AWS",
+   "Azure",
+   "Data modeling",
+   "Data quality",
+   "Databricks",
+   "ETL/pipelines",
+   "Generative AI/LLMs",
+   "Git",
+   "Google Cloud",
+   "Machine learning",
+   "Python",
+   "SQL"
+  ]
+ },
+ {
+  "id": "greenhouse:minitab:8200684003",
+  "title": "Sales Operations Analyst Intern",
+  "skills": [
+   "Forecasting"
+  ]
+ },
+ {
+  "id": "greenhouse:legendcareers:4762592005",
+  "title": "Master Data Management & Governance Intern",
+  "skills": [
+   "Data quality",
+   "Excel",
+   "Machine learning",
+   "SQL"
+  ]
+ },
+ {
+  "id": "greenhouse:minitab:8200490003",
+  "title": "Data Privacy Intern (Summer 2027)",
+  "skills": []
+ },
+ {
+  "id": "greenhouse:tactilemedical:4531456009",
+  "title": "Data Analytics & Enablement Intern",
+  "skills": [
+   "Data quality",
+   "Excel",
+   "Power BI",
+   "SQL",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "greenhouse:legendcareers:4745118005",
+  "title": "Data Intern",
+  "skills": [
+   "Azure",
+   "Data modeling",
+   "Data quality",
+   "ETL/pipelines",
+   "Generative AI/LLMs",
+   "Machine learning",
+   "Power BI",
+   "Python",
+   "SQL",
+   "Snowflake",
+   "Tableau"
+  ]
+ },
+ {
+  "id": "greenhouse:jomboymedia:4477954009",
+  "title": "Business Intelligence Intern - Spring 2027",
+  "skills": [
+   "Data quality",
+   "Excel"
+  ]
+ }
+]

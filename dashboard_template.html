@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internship Skills Tracker</title>
+<style>
+:root{--page:#f9f9f9;--card:#fff;--ink:#191919;--soft:#666;--bar:#257de0;--line:#e7e7e7;--axis:#c2c2c2}
+@media(prefers-color-scheme:dark){:root{--page:#0b0b0b;--card:#191919;--ink:#efefef;--soft:#9c9c9c;--bar:#338ced;--line:#303030;--axis:#474747}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:40px 20px}h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:19px;margin:0 0 4px}
+p{margin:0 0 16px}.soft{color:var(--soft);font-size:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin:22px 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--axis);border-radius:99px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+button:focus-visible,.row:focus-visible,a:focus-visible{outline:2px solid var(--bar);outline-offset:2px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;padding:5px 0;position:relative}
+.row>span{text-align:right;font-size:14px}.track{border-left:1px solid var(--axis);display:flex;align-items:center;gap:8px;height:20px}
+.bar{height:16px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}.row:hover .bar,.row:focus .bar{opacity:.8}
+.val{font-size:14px;font-variant-numeric:tabular-nums}
+.tip{display:none;position:absolute;left:170px;top:-26px;background:var(--ink);color:var(--card);font-size:13px;padding:3px 9px;border-radius:5px;z-index:2;white-space:nowrap}
+.row:hover .tip,.row:focus .tip{display:block}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:500}a{color:inherit}summary{cursor:pointer;font-size:14px;margin-top:14px}
+@media(max-width:520px){.row{grid-template-columns:112px 1fr}.tip{left:120px}}
+</style></head><body><main>
+<h1>What data internships ask for</h1>
+<p>Skills mentioned in <span id="total"></span> US data internship postings, collected from public company job boards.</p>
+<div class="filters" id="filters" role="group" aria-label="Type of role"></div>
+<section><h2 id="heading"></h2><p class="soft">Share of postings that mention each skill, top 12</p>
+<div id="chart"></div>
+<details><summary>Show every skill as a table</summary><div class="scroll"><table><thead><tr><th>Skill</th><th>Postings</th><th>Share</th></tr></thead><tbody id="table"></tbody></table></div></details></section>
+<section><h2>Postings used</h2><p class="soft" id="count"></p><div class="scroll"><table><thead><tr><th>Internship</th><th>Company board</th><th>Location</th></tr></thead><tbody id="jobs"></tbody></table></div></section>
+<p class="soft">Skills were found with __HOW__. Last collected __UPDATED__. Roles are grouped by job title. Large employers that use other job systems, such as Workday, are not included, so this is not every internship.</p>
+</main><script>
+const D=__DATA__,$=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const roles=["All roles","Analytics/Other","Engineering","Science"];$("total").textContent=D.length;
+function draw(role){
+  const P=role==="All roles"?D:D.filter(p=>p.r===role),n={};P.forEach(p=>p.s.forEach(s=>n[s]=(n[s]||0)+1));
+  const S=Object.entries(n).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])),pct=x=>Math.round(100*x/P.length)+"%";
+  [...$("filters").children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===role));
+  $("heading").textContent=`${role}: ${P.length} postings`;
+  $("chart").replaceChildren(...S.slice(0,12).map(([s,c])=>{const r=el("div",null,"row"),t=el("div",null,"track"),b=el("div",null,"bar");
+    r.tabIndex=0;b.style.width=`calc((100% - 50px) * ${c/P.length})`;t.append(b,el("span",pct(c),"val"));r.append(el("span",s),t,el("div",`${c} of ${P.length} postings`,"tip"));return r}));
+  $("table").replaceChildren(...S.map(([s,c])=>{const r=el("tr");r.append(el("td",s),el("td",c),el("td",pct(c)));return r}));
+  $("count").textContent=`${P.length} postings. Some may have closed since they were collected.`;
+  $("jobs").replaceChildren(...P.map(p=>{const r=el("tr"),d=el("td"),a=el("a",p.t);if(/^https:/.test(p.u))a.href=p.u;a.target="_blank";a.rel="noopener";d.append(a);r.append(d,el("td",p.c),el("td",p.l));return r}));
+}
+roles.forEach(r=>{const b=el("button",r);b.onclick=()=>draw(r);$("filters").append(b)});draw(roles[0]);
+</script></body></html>
